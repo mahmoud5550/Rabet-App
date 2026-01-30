@@ -1,0 +1,23 @@
+import axios from "axios";
+
+export async function authRegister(values) {
+  try {
+    const { data } = await axios.post(`https://linked-posts.routemisr.com/users/signup`, values);
+    console.log(data);
+    return data;
+  } catch (error) {
+    console.log(error.response.data);
+    return error.response.data;
+  }
+}
+
+export async function authLogin(values) {
+  try {
+    const { data } = await axios.post(`https://linked-posts.routemisr.com/users/signin`, values);
+    console.log(data);
+    return data;
+  } catch (error) {
+    console.log(error);
+    return error.response.data;
+  }
+}

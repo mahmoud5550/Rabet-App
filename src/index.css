@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Changa:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+
+html {
+  font-family: "Source Sans 3", sans-serif;
+}
+
+@import "tailwindcss";
+
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+@layer utilities {
+  .container {
+    @apply mx-auto;
+
+    @media (width >= 96rem /* 1536px */) {
+      max-width: 90rem /* 1440px */;
+    }
+  }
+
+  .row {
+    @apply flex flex-wrap;
+  }
+}
