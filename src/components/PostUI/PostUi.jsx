@@ -35,7 +35,7 @@ export default function PostUi({ post, commentLimit }) {
     return <>
 
 
-        <div className="max-w-2xl mx-auto bg-white rounded-xl  shadow p-4 mb-6 overflow-hidden">
+        <div className="max-w-2xl mx-auto bg-[rgba(231,233,235,0.59)] rounded-xl  shadow-xl p-4 mb-6 overflow-hidden">
 
             <PostHeader name={post?.user?.name} date={post?.createdAt} photo={post?.user?.photo} />
 
@@ -74,7 +74,7 @@ export default function PostUi({ post, commentLimit }) {
             {/* {comment} */}
             {comments?.length > 0 && commentLimit
                 ? comments?.map((comment) => (
-                    <div key={comment?._id} className="p-2 bg-slate-100 -m-4 -mb-6 my-1">
+                    <div key={comment?._id} className="p-2 bg-gray-300 -m-4 -mb-6 my-1">
                         <Comment
                             name={comment?.commentCreator?.name || "Unknown"}
                             photo={comment?.commentCreator?.photo || imgPlaceholder}
@@ -84,7 +84,7 @@ export default function PostUi({ post, commentLimit }) {
                     </div>
                 ))
                 : comments?.length > 0 ? (
-                    <div className="p-2 bg-slate-100 -m-4 -mb-6 my-1">
+                    <div className="p-2 bg-gray-300 -m-4 -mb-6 my-1">
                         <Comment
                             name={comments[0]?.commentCreator?.name || "Unknown"}
                             photo={comments[0]?.commentCreator?.photo || imgPlaceholder}

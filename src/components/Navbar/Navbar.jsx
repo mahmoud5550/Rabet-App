@@ -33,7 +33,7 @@ export default function Navbar() {
         <div>
 
 
-            <nav className="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b border-default">
+            <nav className="bg-[#dde1ea] fixed w-full z-20 top-0 start-0 border-b border-default">
                 <div className="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
                     <Link to="/" className="flex items-center  rtl:space-x-reverse">
                         <img src={logo} width={50} alt="" />

@@ -46,7 +46,7 @@ export default function CreatePostUi() {
     return <>
 
 
-        <div className="max-w-2xl mx-auto bg-white rounded-xl  shadow p-4 mb-6 overflow-hidden">
+        <div className="max-w-2xl mx-auto bg-white rounded-xl  shadow-lg p-4 mb-6 overflow-hidden">
 
             <form onSubmit={handleSubmit(handlePost)} >
 

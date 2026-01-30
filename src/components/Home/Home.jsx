@@ -34,7 +34,7 @@ export default function Home() {
 
         <CreatePostUi />
 
-        {isLoading ? <div className=""><SkeletonUi /> <SkeletonUi /></div> : data?.map((post) => {
+        {isLoading ? <div className=""><SkeletonUi /> <SkeletonUi /></div> : data.reverse()?.map((post) => {
             return <PostUi post={post} key={post.id} commentLimit={false} />
         })}
     </>
